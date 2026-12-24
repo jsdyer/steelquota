@@ -1,0 +1,8 @@
+{
+  "programs": [
+    "refresh.py"
+  ],
+  "scope": "Global Affairs Canada reports steel tariff rate quota balances and reported use by country.",
+  "selector": "product",
+  "source": "https://www.international.gc.ca/trade-commerce/controls-controles/steel-acier/trq_data-donnees_tarifaires.aspx?lang=eng"
+}

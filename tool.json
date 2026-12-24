@@ -1,16 +1,27 @@
 {
-  "id": "coolcode-tool-template",
-  "title": "CoolCode Tool Starter",
-  "description": "A browser-only example that trims lines and removes exact duplicates.",
-  "category": "security",
-  "tags": ["text", "lines", "duplicates"],
-  "icon": "scan-search",
-  "url": "/coolcode-tool-template/",
-  "source": "https://github.com/jsdyer/coolcode-tool-template",
+  "id": "steelquota",
+  "title": "Steel Quota",
+  "description": "Which Canadian steel import quotas still have room? Compare products, partner groups and earlier quarters in kilograms.",
+  "category": "money",
+  "tags": [
+    "steel",
+    "imports",
+    "TRQ",
+    "coated",
+    "sheet",
+    "tariffs",
+    "trade",
+    "quotas",
+    "weight"
+  ],
+  "icon": "package-search",
+  "url": "/steelquota/",
+  "source": "https://github.com/jsdyer/steelquota",
   "hosting": "project",
   "access": "browser",
   "data_info": {
-    "mode": "local",
-    "detail": "The browser reads the text you paste and compares its lines."
+    "mode": "snapshot",
+    "detail": "Global Affairs Canada reports steel tariff rate quota balances and reported use by country.",
+    "cadence": "Daily source checks"
   }
 }

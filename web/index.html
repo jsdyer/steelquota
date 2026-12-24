@@ -1,40 +1,26 @@
 <!doctype html>
-<html lang="en-CA" data-theme="forest">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="{{DESCRIPTION}}">
-  <title>{{TITLE}} · CoolCode</title>
-  <link rel="stylesheet" href="./style.css">
-  <script type="module" src="./app.mjs"></script>
-  {{VISIT_COUNTER}}
-</head>
-<body data-tool-id="{{TOOL_ID}}">
-  <a class="skip" href="#main">Skip to content</a>
-  <header><a href="https://coolcode.ca/">← CoolCode.ca</a><a href="{{SOURCE_URL}}">Source &amp; instructions ↗</a></header>
-  <main id="main">
-    <h1>{{TITLE}}</h1>
-    <p class="intro">{{DESCRIPTION}}</p>
-    {{COMMITMENTS}}
-    <section aria-labelledby="example-title">
-      <h2 id="example-title">Remove duplicate lines</h2>
-      <p>Edit the city names or paste your own list, one item per line. The first copy of each line keeps its place.</p>
-      <p id="status" role="status" aria-live="polite">3 unique lines. 1 duplicate removed.</p>
-      <div class="panels">
-        <div><label for="input">Original lines</label><textarea id="input" rows="5" maxlength="100000" spellcheck="false" placeholder="Paste one item per line">Halifax
-Langley
-Halifax
-Vancouver</textarea></div>
-        <div><label for="output">Cleaned lines</label><textarea id="output" rows="5" readonly spellcheck="false">Halifax
-Langley
-Vancouver</textarea></div>
-      </div>
-      <div class="actions"><button id="sample" type="button">Restore example</button><button id="clear" type="button">Clear</button><button id="copy" type="button" hidden>Copy result</button></div>
-      <noscript><p>This tool needs JavaScript to process your text. The source is available above.</p></noscript>
-    </section>
-    <!-- common-use-links -->
-    <aside aria-label="Privacy"><strong>Stays on your device.</strong> The browser processes your text in this tab. Reloading clears it.</aside>
-  </main>
-  <footer>Part of <a href="https://coolcode.ca/">the CoolCode collection</a>. {{ISSUE_LINK}}</footer>
-</body>
-</html>
+<html lang="en-CA"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Steel Quota | Canadian steel import balances</title><link rel="stylesheet" href="./style.css"><script defer src="./data.js"></script><script defer src="./app.js"></script></head>
+<body><header><div class="wrap">
+<div class="mast"><a href="https://coolcode.ca/">CoolCode.ca</a><span>Trade &amp; industry &nbsp; / &nbsp; Canada</span></div>
+<h1>Steel Quota</h1>
+<p class="intro">How close is Canada to filling its steel import quotas? Pick a product, check the exact kilograms left and see which countries used the allowance.</p>
+<small>No account · No tracking · Official sources</small></div></header>
+<main><noscript>Enable JavaScript to compare steel reports or open the official tables below.</noscript>
+<div class="controls"><label>Steel product<select id="product"></select></label><label>Partner group<select id="group"><option value="FTA">Free trade agreement partners</option><option value="non-FTA">Non-FTA partners</option></select></label><label>Quota period<select id="period"></select></label></div>
+<div class="tags"><strong>Try a story</strong><button id="tiny">The last three kilos</button><button id="mismatch">Two totals for steel plate</button><button id="today">Latest period</button></div>
+<div class="split">
+<section id="gauge"><span class="eyebrow" id="span"></span><h2 id="result" aria-live="polite"></h2><div class="metric" id="remaining"></div>
+<div id="meter"></div><div class="line"><strong id="used"></strong><strong id="pct"></strong></div>
+<p id="why" class="highlight"></p><p id="summary"></p>
+<p class="note" id="when"></p><a id="source">Open the official report ↗</a></section>
+<section><h2>Who used the quota?</h2><p id="cap"></p><p id="diff" class="highlight"></p><ol id="countries" class="list scroll" tabindex="0" aria-label="Country utilization in kilograms"></ol><p class="note">Bars show each country's use against the class quota. The report omits unused country entries.</p></section></div>
+<section><span class="eyebrow">All products · selected group and period</span><h2>Which quotas have run out?</h2><p id="tally"></p><div class="tags"><button id="order" aria-pressed="false">Least room first</button><button id="export">Download this period · CSV</button></div>
+<div id="grid"></div></section>
+<div class="split"><section><h2 id="historyTitle">A look back</h2><p>Choose a period to inspect its last recorded balance. The periods differ in length and quota size.</p><div id="past"></div></section>
+<section><h2>When did it fill up?</h2><p id="first"></p><div id="daily" class="scroll"></div><p class="note">One last observation per UTC capture day. Later reports may revise earlier totals. A zero on the first day we checked cannot establish the day the quota ran out.</p></section></div>
+<details open><summary>What is a tariff rate quota?</summary>
+<p>Imagine an allowance for an imported product. Up to a specified weight, eligible imports can enter under the quota. Above it, extra charges may apply. Different products and partner groups have separate allowances. A country may also hit its own limit while the group still has room.</p>
+<p>We use Global Affairs Canada’s product summary for the balance. The country section is shown separately whenever the totals disagree. A source label of “Max Utilized” with zero remaining means the full product quota is used. Country amounts with that label stay unquantified.</p>
+<p>These figures measure quota use. They cannot tell you the duties paid or prove the steel arrived. Always consult current notices for shipment decisions.</p>
+<p><a href="https://www.international.gc.ca/trade-commerce/controls-controles/steel-acier/trq_data-donnees_tarifaires.aspx?lang=eng">Global Affairs Canada reports</a> · <a href="https://github.com/jsdyer/steelquota/tree/main/captures">All saved editions</a></p></details>
+</main><footer class="wrap"><p>By Jeffrey Dyer · Independent adaptation. No government endorsement. Selections stay in your browser.</p><a href="https://coolcode.ca/importtrail/">Explore import values</a> · <a href="https://coolcode.ca/millshift/">Explore sawmill output</a></footer></body></html>
