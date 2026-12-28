@@ -1,0 +1,9 @@
+{
+  "checked_at": "2026-12-28T23:26:09+00:00",
+  "started_at": "2026-12-28T23:26:06+00:00",
+  "source_scope": "Global Affairs Canada reports steel tariff rate quota balances and reported use by country.",
+  "programs": [
+    "refresh.py"
+  ],
+  "sha256": "f927c3db2fbfdf506cdae4446127fd40aee788b09dabd4f8fe72d67db59c8274"
+}
