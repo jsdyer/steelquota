@@ -1,0 +1,46 @@
+{
+  "sources": [
+    {
+      "url": "https://www.international.gc.ca/trade-commerce/controls-controles/steel-acier/trq_data-donnees_tarifaires.aspx?lang=eng",
+      "sha256": "e87a500f4b6af4afc672783d23e655f4fec9336bf24c365c8c9536466c02fefc",
+      "bytes": 28106,
+      "retrieved_utc": "2026-12-31T15:26:33+00:00"
+    },
+    {
+      "url": "https://www.eics-scei.gc.ca/report-rapport/TRQ_FTA-Y2Q3.htm",
+      "sha256": "020c7ac5bc955a2ffd843bfba90fe757b1ca2615f36abda3ece7bb565b80cc45",
+      "bytes": 314010,
+      "retrieved_utc": "2026-12-31T15:26:34+00:00"
+    },
+    {
+      "url": "https://www.eics-scei.gc.ca/report-rapport/TRQ_FTA-Y2Q2.htm",
+      "sha256": "96c22687e87a661d14792fd12091e79b12e7638b2aa9209e6cfd32c084d66785",
+      "bytes": 386102,
+      "retrieved_utc": "2026-12-31T15:26:35+00:00"
+    },
+    {
+      "url": "https://www.eics-scei.gc.ca/report-rapport/TRQ_NFTA-Y2Q3.htm",
+      "sha256": "3f9d4a48379595a7d97406fef96b854373cb5438b144503e494e066d13c5b827",
+      "bytes": 290389,
+      "retrieved_utc": "2026-12-31T15:26:36+00:00"
+    },
+    {
+      "url": "https://www.eics-scei.gc.ca/report-rapport/TRQ_NFTA-Y2Q2.htm",
+      "sha256": "fac1f26b59a452eb369c96d30a364d923512aca26a1e0bbcbff1570afe03bc89",
+      "bytes": 321296,
+      "retrieved_utc": "2026-12-31T15:26:36+00:00"
+    }
+  ],
+  "outputs": [
+    {
+      "file": "quotas-2a74901014080cc0.csv",
+      "sha256": "2a74901014080cc093d70c7bcd29afd1e3b2672e8d8dc5710fd45cf270118cc6",
+      "rows": 92
+    },
+    {
+      "file": "countries-44f5c48231c48f2f.csv",
+      "sha256": "44f5c48231c48f2f2c7563ae57f7edd8744fff9a66d66e32d8fed346e43cfde1",
+      "rows": 441
+    }
+  ]
+}

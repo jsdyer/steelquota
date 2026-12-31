@@ -1,0 +1,93 @@
+start,end,group,number,product,quota_kg,max_country_share_pct,used_kg,used_pct,remaining_kg,source_label,updated_et,url,country_subtotal_kg
+2026-12-30,2027-03-29,FTA,1,Carbon Steel Ingots,92400,77,0,0.00,92400,,2026-12-31 01:00:32 ET,https://www.eics-scei.gc.ca/report-rapport/TRQ_FTA-Y2Q3.htm,0
+2026-12-30,2027-03-29,FTA,2,Steel Billets and Blooms,17649400,40,69728,0.40,17579672,,2026-12-31 01:00:32 ET,https://www.eics-scei.gc.ca/report-rapport/TRQ_FTA-Y2Q3.htm,69728
+2026-12-30,2027-03-29,FTA,3,Hot-Rolled Sheet,8569800,71,8569800,100.00,0,,2026-12-31 01:00:32 ET,https://www.eics-scei.gc.ca/report-rapport/TRQ_FTA-Y2Q3.htm,8569800
+2026-12-30,2027-03-29,FTA,4,Floor Plate,33400,66,0,0.00,33400,,2026-12-31 01:00:32 ET,https://www.eics-scei.gc.ca/report-rapport/TRQ_FTA-Y2Q3.htm,0
+2026-12-30,2027-03-29,FTA,5,Steel Plate,38517700,33,38517700,100.00,0,,2026-12-31 01:00:32 ET,https://www.eics-scei.gc.ca/report-rapport/TRQ_FTA-Y2Q3.htm,38517700
+2026-12-30,2027-03-29,FTA,6,Cold-Rolled Sheet,2785800,35,1430815,51.36,1354985,,2026-12-31 01:00:32 ET,https://www.eics-scei.gc.ca/report-rapport/TRQ_FTA-Y2Q3.htm,1430815
+2026-12-30,2027-03-29,FTA,7,Tin,2173800,56,753189,34.65,1420611,,2026-12-31 01:00:32 ET,https://www.eics-scei.gc.ca/report-rapport/TRQ_FTA-Y2Q3.htm,753189
+2026-12-30,2027-03-29,FTA,8,Coated Steel Sheet,45101800,20,17917065,39.73,27184735,,2026-12-31 01:00:32 ET,https://www.eics-scei.gc.ca/report-rapport/TRQ_FTA-Y2Q3.htm,17917065
+2026-12-30,2027-03-29,FTA,9,Pre-Painted,23845800,90,23841463,99.98,4337,,2026-12-31 01:00:32 ET,https://www.eics-scei.gc.ca/report-rapport/TRQ_FTA-Y2Q3.htm,23841463
+2026-12-30,2027-03-29,FTA,10,Rebar,41146900,37,34910061,84.84,6236839,,2026-12-31 01:00:32 ET,https://www.eics-scei.gc.ca/report-rapport/TRQ_FTA-Y2Q3.htm,34910061
+2026-12-30,2027-03-29,FTA,11,Hot-Rolled Bar,8750300,58,1918734,21.93,6831566,,2026-12-31 01:00:32 ET,https://www.eics-scei.gc.ca/report-rapport/TRQ_FTA-Y2Q3.htm,1918734
+2026-12-30,2027-03-29,FTA,12,Wire Rod,16514800,59,9064461,54.89,7450339,,2026-12-31 01:00:32 ET,https://www.eics-scei.gc.ca/report-rapport/TRQ_FTA-Y2Q3.htm,9064461
+2026-12-30,2027-03-29,FTA,13,Cold Finished Bars,6559300,39,274088,4.18,6285212,,2026-12-31 01:00:32 ET,https://www.eics-scei.gc.ca/report-rapport/TRQ_FTA-Y2Q3.htm,274088
+2026-12-30,2027-03-29,FTA,14,Structural Steel,3467600,69,3465258,99.93,2342,,2026-12-31 01:00:32 ET,https://www.eics-scei.gc.ca/report-rapport/TRQ_FTA-Y2Q3.htm,3465258
+2026-12-30,2027-03-29,FTA,15,Steel Wire,7370100,24,7370100,100.00,0,,2026-12-31 01:00:32 ET,https://www.eics-scei.gc.ca/report-rapport/TRQ_FTA-Y2Q3.htm,7370100
+2026-12-30,2027-03-29,FTA,16,Stainless Steel Ingots,1100,83,0,0.00,1100,,2026-12-31 01:00:32 ET,https://www.eics-scei.gc.ca/report-rapport/TRQ_FTA-Y2Q3.htm,0
+2026-12-30,2027-03-29,FTA,17,Stainless Steel Billets and Blooms,5800,57,0,0.00,5800,,2026-12-31 01:00:32 ET,https://www.eics-scei.gc.ca/report-rapport/TRQ_FTA-Y2Q3.htm,0
+2026-12-30,2027-03-29,FTA,18,Line Pipe,6580900,45,755774,11.48,5825126,,2026-12-31 01:00:32 ET,https://www.eics-scei.gc.ca/report-rapport/TRQ_FTA-Y2Q3.htm,755774
+2026-12-30,2027-03-29,FTA,19,Oil Country Tubular Goods,9837700,86,9837617,100.00,83,,2026-12-31 01:00:32 ET,https://www.eics-scei.gc.ca/report-rapport/TRQ_FTA-Y2Q3.htm,9837617
+2026-12-30,2027-03-29,FTA,20,Standard Pipe,23152200,35,9417327,40.68,13734873,,2026-12-31 01:00:32 ET,https://www.eics-scei.gc.ca/report-rapport/TRQ_FTA-Y2Q3.htm,9417327
+2026-12-30,2027-03-29,FTA,21,Large Diameter Line Pipe,10693500,76,6727526,62.91,3965974,,2026-12-31 01:00:32 ET,https://www.eics-scei.gc.ca/report-rapport/TRQ_FTA-Y2Q3.htm,6727526
+2026-12-30,2027-03-29,FTA,22,Piling Pipe,800,77,0,0.00,800,,2026-12-31 01:00:32 ET,https://www.eics-scei.gc.ca/report-rapport/TRQ_FTA-Y2Q3.htm,0
+2026-12-30,2027-03-29,FTA,23,Hollow Structural Sections,3273500,35,2000692,61.12,1272808,,2026-12-31 01:00:32 ET,https://www.eics-scei.gc.ca/report-rapport/TRQ_FTA-Y2Q3.htm,2000692
+2026-09-30,2026-12-29,FTA,1,Carbon Steel Ingots,92400,77,1434,1.55,90966,,2026-12-31 01:00:32 ET,https://www.eics-scei.gc.ca/report-rapport/TRQ_FTA-Y2Q2.htm,1434
+2026-09-30,2026-12-29,FTA,2,Steel Billets and Blooms,17649400,40,7439406,42.15,10209994,,2026-12-31 01:00:32 ET,https://www.eics-scei.gc.ca/report-rapport/TRQ_FTA-Y2Q2.htm,7439406
+2026-09-30,2026-12-29,FTA,3,Hot-Rolled Sheet,8569800,71,8470613,98.84,99187,,2026-12-31 01:00:32 ET,https://www.eics-scei.gc.ca/report-rapport/TRQ_FTA-Y2Q2.htm,8470613
+2026-09-30,2026-12-29,FTA,4,Floor Plate,33400,66,127,0.38,33273,,2026-12-31 01:00:32 ET,https://www.eics-scei.gc.ca/report-rapport/TRQ_FTA-Y2Q2.htm,127
+2026-09-30,2026-12-29,FTA,5,Steel Plate,38517700,33,38517700,100.00,0,,2026-12-31 01:00:32 ET,https://www.eics-scei.gc.ca/report-rapport/TRQ_FTA-Y2Q2.htm,38517700
+2026-09-30,2026-12-29,FTA,6,Cold-Rolled Sheet,2785800,35,2700439,96.94,85361,,2026-12-31 01:00:32 ET,https://www.eics-scei.gc.ca/report-rapport/TRQ_FTA-Y2Q2.htm,2700439
+2026-09-30,2026-12-29,FTA,7,Tin,2156400,56,2156400,100.00,0,,2026-12-31 01:00:32 ET,https://www.eics-scei.gc.ca/report-rapport/TRQ_FTA-Y2Q2.htm,
+2026-09-30,2026-12-29,FTA,8,Coated Steel Sheet,31128200,25,31128197,100.00,3,,2026-12-31 01:00:32 ET,https://www.eics-scei.gc.ca/report-rapport/TRQ_FTA-Y2Q2.htm,31128197
+2026-09-30,2026-12-29,FTA,9,Pre-Painted,23763800,90,23763775,100.00,25,,2026-12-31 01:00:32 ET,https://www.eics-scei.gc.ca/report-rapport/TRQ_FTA-Y2Q2.htm,23763775
+2026-09-30,2026-12-29,FTA,10,Rebar,28710400,45,28708713,99.99,1687,,2026-12-31 01:00:32 ET,https://www.eics-scei.gc.ca/report-rapport/TRQ_FTA-Y2Q2.htm,28708713
+2026-09-30,2026-12-29,FTA,11,Hot-Rolled Bar,8750300,58,8748380,99.98,1920,,2026-12-31 01:00:32 ET,https://www.eics-scei.gc.ca/report-rapport/TRQ_FTA-Y2Q2.htm,8748380
+2026-09-30,2026-12-29,FTA,12,Wire Rod,16514800,59,13755891,83.29,2758909,,2026-12-31 01:00:32 ET,https://www.eics-scei.gc.ca/report-rapport/TRQ_FTA-Y2Q2.htm,13755891
+2026-09-30,2026-12-29,FTA,13,Cold Finished Bars,6559300,39,5438809,82.92,1120491,,2026-12-31 01:00:32 ET,https://www.eics-scei.gc.ca/report-rapport/TRQ_FTA-Y2Q2.htm,5438809
+2026-09-30,2026-12-29,FTA,14,Structural Steel,3467600,69,3467600,100.00,0,,2026-12-31 01:00:32 ET,https://www.eics-scei.gc.ca/report-rapport/TRQ_FTA-Y2Q2.htm,3467600
+2026-09-30,2026-12-29,FTA,15,Steel Wire,7370100,24,7370100,100.00,0,,2026-12-31 01:00:32 ET,https://www.eics-scei.gc.ca/report-rapport/TRQ_FTA-Y2Q2.htm,7370100
+2026-09-30,2026-12-29,FTA,16,Stainless Steel Ingots,1100,83,11,1.00,1089,,2026-12-31 01:00:32 ET,https://www.eics-scei.gc.ca/report-rapport/TRQ_FTA-Y2Q2.htm,11
+2026-09-30,2026-12-29,FTA,17,Stainless Steel Billets and Blooms,5800,57,3910,67.41,1890,,2026-12-31 01:00:32 ET,https://www.eics-scei.gc.ca/report-rapport/TRQ_FTA-Y2Q2.htm,3910
+2026-09-30,2026-12-29,FTA,18,Line Pipe,6248600,45,4202085,67.25,2046515,,2026-12-31 01:00:32 ET,https://www.eics-scei.gc.ca/report-rapport/TRQ_FTA-Y2Q2.htm,4202085
+2026-09-30,2026-12-29,FTA,19,Oil Country Tubular Goods,9800800,86,9800800,100.00,0,,2026-12-31 01:00:32 ET,https://www.eics-scei.gc.ca/report-rapport/TRQ_FTA-Y2Q2.htm,9800800
+2026-09-30,2026-12-29,FTA,20,Standard Pipe,13489500,58,13484537,99.96,4963,,2026-12-31 01:00:32 ET,https://www.eics-scei.gc.ca/report-rapport/TRQ_FTA-Y2Q2.htm,13484537
+2026-09-30,2026-12-29,FTA,21,Large Diameter Line Pipe,10693500,76,9075566,84.87,1617934,,2026-12-31 01:00:32 ET,https://www.eics-scei.gc.ca/report-rapport/TRQ_FTA-Y2Q2.htm,9075566
+2026-09-30,2026-12-29,FTA,22,Piling Pipe,800,77,0,0.00,800,,2026-12-31 01:00:32 ET,https://www.eics-scei.gc.ca/report-rapport/TRQ_FTA-Y2Q2.htm,0
+2026-09-30,2026-12-29,FTA,23,Hollow Structural Sections,2776900,41,2727007,98.20,49893,,2026-12-31 01:00:32 ET,https://www.eics-scei.gc.ca/report-rapport/TRQ_FTA-Y2Q2.htm,2727007
+2026-12-30,2027-03-29,non-FTA,1,Carbon Steel Ingots,5600,97,0,0.00,5600,,2026-12-31 01:00:32 ET,https://www.eics-scei.gc.ca/report-rapport/TRQ_NFTA-Y2Q3.htm,0
+2026-12-30,2027-03-29,non-FTA,2,Steel Billets and Blooms,30472500,70,9490,0.03,30463010,,2026-12-31 01:00:32 ET,https://www.eics-scei.gc.ca/report-rapport/TRQ_NFTA-Y2Q3.htm,9490
+2026-12-30,2027-03-29,non-FTA,3,Hot-Rolled Sheet,2366700,41,10369,0.44,2356331,,2026-12-31 01:00:32 ET,https://www.eics-scei.gc.ca/report-rapport/TRQ_NFTA-Y2Q3.htm,10369
+2026-12-30,2027-03-29,non-FTA,4,Floor Plate,2400,98,0,0.00,2400,,2026-12-31 01:00:32 ET,https://www.eics-scei.gc.ca/report-rapport/TRQ_NFTA-Y2Q3.htm,0
+2026-12-30,2027-03-29,non-FTA,5,Steel Plate,5201200,36,5077410,97.62,123790,,2026-12-31 01:00:32 ET,https://www.eics-scei.gc.ca/report-rapport/TRQ_NFTA-Y2Q3.htm,5077410
+2026-12-30,2027-03-29,non-FTA,6,Cold-Rolled Sheet,6168400,56,5414368,87.78,754032,,2026-12-31 01:00:32 ET,https://www.eics-scei.gc.ca/report-rapport/TRQ_NFTA-Y2Q3.htm,5414368
+2026-12-30,2027-03-29,non-FTA,7,Tin,378300,86,0,0.00,378300,,2026-12-31 01:00:32 ET,https://www.eics-scei.gc.ca/report-rapport/TRQ_NFTA-Y2Q3.htm,0
+2026-12-30,2027-03-29,non-FTA,8,Coated Steel Sheet,15006400,43,14797522,98.61,208878,,2026-12-31 01:00:32 ET,https://www.eics-scei.gc.ca/report-rapport/TRQ_NFTA-Y2Q3.htm,14797522
+2026-12-30,2027-03-29,non-FTA,9,Pre-Painted,3446400,58,2667508,77.40,778892,,2026-12-31 01:00:32 ET,https://www.eics-scei.gc.ca/report-rapport/TRQ_NFTA-Y2Q3.htm,2667508
+2026-12-30,2027-03-29,non-FTA,10,Rebar,10129300,36,10129300,100.00,0,,2026-12-31 01:00:32 ET,https://www.eics-scei.gc.ca/report-rapport/TRQ_NFTA-Y2Q3.htm,10129300
+2026-12-30,2027-03-29,non-FTA,11,Hot-Rolled Bar,5886100,42,2401276,40.80,3484824,,2026-12-31 01:00:32 ET,https://www.eics-scei.gc.ca/report-rapport/TRQ_NFTA-Y2Q3.htm,2401276
+2026-12-30,2027-03-29,non-FTA,12,Wire Rod,1571700,45,703830,44.78,867870,,2026-12-31 01:00:32 ET,https://www.eics-scei.gc.ca/report-rapport/TRQ_NFTA-Y2Q3.htm,703830
+2026-12-30,2027-03-29,non-FTA,13,Cold Finished Bars,214400,54,94426,44.04,119974,,2026-12-31 01:00:32 ET,https://www.eics-scei.gc.ca/report-rapport/TRQ_NFTA-Y2Q3.htm,94426
+2026-12-30,2027-03-29,non-FTA,14,Structural Steel,3753500,52,3753500,100.00,0,,2026-12-31 01:00:32 ET,https://www.eics-scei.gc.ca/report-rapport/TRQ_NFTA-Y2Q3.htm,3753500
+2026-12-30,2027-03-29,non-FTA,15,Steel Wire,4114600,70,4114600,100.00,0,,2026-12-31 01:00:32 ET,https://www.eics-scei.gc.ca/report-rapport/TRQ_NFTA-Y2Q3.htm,4114600
+2026-12-30,2027-03-29,non-FTA,16,Stainless Steel Ingots,100,75,0,0.00,100,,2026-12-31 01:00:32 ET,https://www.eics-scei.gc.ca/report-rapport/TRQ_NFTA-Y2Q3.htm,0
+2026-12-30,2027-03-29,non-FTA,17,Stainless Steel Billets and Blooms,32900,87,0,0.00,32900,,2026-12-31 01:00:32 ET,https://www.eics-scei.gc.ca/report-rapport/TRQ_NFTA-Y2Q3.htm,0
+2026-12-30,2027-03-29,non-FTA,18,Line Pipe,2382400,60,1580372,66.34,802028,,2026-12-31 01:00:32 ET,https://www.eics-scei.gc.ca/report-rapport/TRQ_NFTA-Y2Q3.htm,1580372
+2026-12-30,2027-03-29,non-FTA,19,Oil Country Tubular Goods,3138000,53,3138000,100.00,0,,2026-12-31 01:00:32 ET,https://www.eics-scei.gc.ca/report-rapport/TRQ_NFTA-Y2Q3.htm,3138000
+2026-12-30,2027-03-29,non-FTA,20,Standard Pipe,7792900,24,7518359,96.48,274541,,2026-12-31 01:00:32 ET,https://www.eics-scei.gc.ca/report-rapport/TRQ_NFTA-Y2Q3.htm,7518359
+2026-12-30,2027-03-29,non-FTA,21,Large Diameter Line Pipe,927900,70,0,0.00,927900,,2026-12-31 01:00:32 ET,https://www.eics-scei.gc.ca/report-rapport/TRQ_NFTA-Y2Q3.htm,0
+2026-12-30,2027-03-29,non-FTA,22,Piling Pipe,2689800,92,2474616,92.00,215184,,2026-12-31 01:00:32 ET,https://www.eics-scei.gc.ca/report-rapport/TRQ_NFTA-Y2Q3.htm,2474616
+2026-12-30,2027-03-29,non-FTA,23,Hollow Structural Sections,2265900,42,1484530,65.52,781370,,2026-12-31 01:00:32 ET,https://www.eics-scei.gc.ca/report-rapport/TRQ_NFTA-Y2Q3.htm,1484530
+2026-09-30,2026-12-29,non-FTA,1,Carbon Steel Ingots,5600,97,0,0.00,5600,,2026-12-31 01:00:32 ET,https://www.eics-scei.gc.ca/report-rapport/TRQ_NFTA-Y2Q2.htm,0
+2026-09-30,2026-12-29,non-FTA,2,Steel Billets and Blooms,30472500,70,168529,0.55,30303971,,2026-12-31 01:00:32 ET,https://www.eics-scei.gc.ca/report-rapport/TRQ_NFTA-Y2Q2.htm,168529
+2026-09-30,2026-12-29,non-FTA,3,Hot-Rolled Sheet,2366700,41,2153457,90.99,213243,,2026-12-31 01:00:32 ET,https://www.eics-scei.gc.ca/report-rapport/TRQ_NFTA-Y2Q2.htm,2153457
+2026-09-30,2026-12-29,non-FTA,4,Floor Plate,2400,98,2352,98.00,48,,2026-12-31 01:00:32 ET,https://www.eics-scei.gc.ca/report-rapport/TRQ_NFTA-Y2Q2.htm,2352
+2026-09-30,2026-12-29,non-FTA,5,Steel Plate,5201200,36,5200562,99.99,638,,2026-12-31 01:00:32 ET,https://www.eics-scei.gc.ca/report-rapport/TRQ_NFTA-Y2Q2.htm,5200562
+2026-09-30,2026-12-29,non-FTA,6,Cold-Rolled Sheet,6168400,56,6168400,100.00,0,,2026-12-31 01:00:32 ET,https://www.eics-scei.gc.ca/report-rapport/TRQ_NFTA-Y2Q2.htm,6168400
+2026-09-30,2026-12-29,non-FTA,7,Tin,382900,84,195833,51.14,187067,,2026-12-31 01:00:32 ET,https://www.eics-scei.gc.ca/report-rapport/TRQ_NFTA-Y2Q2.htm,195833
+2026-09-30,2026-12-29,non-FTA,8,Coated Steel Sheet,18732800,37,18732800,100.00,0,,2026-12-31 01:00:32 ET,https://www.eics-scei.gc.ca/report-rapport/TRQ_NFTA-Y2Q2.htm,18732800
+2026-09-30,2026-12-29,non-FTA,9,Pre-Painted,3466000,58,3457229,99.75,8771,,2026-12-31 01:00:32 ET,https://www.eics-scei.gc.ca/report-rapport/TRQ_NFTA-Y2Q2.htm,3457229
+2026-09-30,2026-12-29,non-FTA,10,Rebar,13445100,29,13445100,100.00,0,,2026-12-31 01:00:32 ET,https://www.eics-scei.gc.ca/report-rapport/TRQ_NFTA-Y2Q2.htm,13445100
+2026-09-30,2026-12-29,non-FTA,11,Hot-Rolled Bar,5886100,42,5886100,100.00,0,,2026-12-31 01:00:32 ET,https://www.eics-scei.gc.ca/report-rapport/TRQ_NFTA-Y2Q2.htm,5886100
+2026-09-30,2026-12-29,non-FTA,12,Wire Rod,1571700,45,1336178,85.01,235522,,2026-12-31 01:00:32 ET,https://www.eics-scei.gc.ca/report-rapport/TRQ_NFTA-Y2Q2.htm,1336178
+2026-09-30,2026-12-29,non-FTA,13,Cold Finished Bars,214400,54,186614,87.04,27786,,2026-12-31 01:00:32 ET,https://www.eics-scei.gc.ca/report-rapport/TRQ_NFTA-Y2Q2.htm,186614
+2026-09-30,2026-12-29,non-FTA,14,Structural Steel,3753500,52,3753500,100.00,0,,2026-12-31 01:00:32 ET,https://www.eics-scei.gc.ca/report-rapport/TRQ_NFTA-Y2Q2.htm,3753500
+2026-09-30,2026-12-29,non-FTA,15,Steel Wire,4114600,70,4040255,98.19,74345,,2026-12-31 01:00:32 ET,https://www.eics-scei.gc.ca/report-rapport/TRQ_NFTA-Y2Q2.htm,4040255
+2026-09-30,2026-12-29,non-FTA,16,Stainless Steel Ingots,100,75,0,0.00,100,,2026-12-31 01:00:32 ET,https://www.eics-scei.gc.ca/report-rapport/TRQ_NFTA-Y2Q2.htm,0
+2026-09-30,2026-12-29,non-FTA,17,Stainless Steel Billets and Blooms,32900,87,8428,25.62,24472,,2026-12-31 01:00:32 ET,https://www.eics-scei.gc.ca/report-rapport/TRQ_NFTA-Y2Q2.htm,8428
+2026-09-30,2026-12-29,non-FTA,18,Line Pipe,2472000,59,2363386,95.61,108614,,2026-12-31 01:00:32 ET,https://www.eics-scei.gc.ca/report-rapport/TRQ_NFTA-Y2Q2.htm,2363386
+2026-09-30,2026-12-29,non-FTA,19,Oil Country Tubular Goods,3126500,53,3126500,100.00,0,,2026-12-31 01:00:32 ET,https://www.eics-scei.gc.ca/report-rapport/TRQ_NFTA-Y2Q2.htm,3126500
+2026-09-30,2026-12-29,non-FTA,20,Standard Pipe,10369200,21,10368996,100.00,204,,2026-12-31 01:00:32 ET,https://www.eics-scei.gc.ca/report-rapport/TRQ_NFTA-Y2Q2.htm,10368996
+2026-09-30,2026-12-29,non-FTA,21,Large Diameter Line Pipe,927900,70,476,0.05,927424,,2026-12-31 01:00:32 ET,https://www.eics-scei.gc.ca/report-rapport/TRQ_NFTA-Y2Q2.htm,476
+2026-09-30,2026-12-29,non-FTA,22,Piling Pipe,2689800,92,2474616,92.00,215184,,2026-12-31 01:00:32 ET,https://www.eics-scei.gc.ca/report-rapport/TRQ_NFTA-Y2Q2.htm,2474616
+2026-09-30,2026-12-29,non-FTA,23,Hollow Structural Sections,2398500,40,2043277,85.19,355223,,2026-12-31 01:00:32 ET,https://www.eics-scei.gc.ca/report-rapport/TRQ_NFTA-Y2Q2.htm,2043277
